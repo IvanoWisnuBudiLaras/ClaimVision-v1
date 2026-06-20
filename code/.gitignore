@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime artifacts
+.cache/
+checkpoints/
+models/
+artifacts/
+evaluation/results/
+
+# Generated submissions
+code.zip
+output.csv
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,1 @@
+"""Checkpointed claim-processing pipeline."""
